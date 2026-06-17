@@ -1,0 +1,46 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec.bak
+
+# ── Virtual Environments ─────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+
+# ── PyInstaller ──────────────────────────────────────────────────────────────
+# Build artifacts — người dùng tải từ GitHub Releases
+build/
+dist/
+*.spec.bak
+
+# ── Config người dùng (NHẠY CẢM) ─────────────────────────────────────────────
+# config.json lưu danh sách cho phép/chặn cá nhân — không push lên git
+# File này sẽ được tự tạo khi chạy lần đầu tại %APPDATA%\StudyDiscipline\
+config.json
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+walkthrough.md

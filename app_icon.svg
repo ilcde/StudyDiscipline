@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Nền tảng Icon: Vòng tròn màu xanh đậm, tượng trưng cho sự tập trung sâu -->
+  <circle cx="128" cy="128" r="120" fill="#1e1b4b" />
+  
+  <!-- Chiếc khiên bảo vệ (Discipline/Blocker) -->
+  <path d="M128 32 C 128 32, 184 48, 208 64 C 208 144, 176 200, 128 224 C 80 200, 48 144, 48 64 C 72 48, 128 32, 128 32 Z" 
+        fill="#4f46e5" stroke="#818cf8" stroke-width="8" stroke-linejoin="round"/>
+        
+  <!-- Cuốn sách đang mở (Study) -->
+  <path d="M128 176 L 128 104 C 128 104, 152 88, 176 104 L 176 176 C 152 160, 128 176, 128 176 Z" 
+        fill="#e0e7ff" />
+  <path d="M128 176 L 128 104 C 128 104, 104 88, 80 104 L 80 176 C 104 160, 128 176, 128 176 Z" 
+        fill="#c7d2fe" />
+        
+  <!-- Điểm nhấn trên sách (Dấu checkmark biểu thị hoàn thành/kỷ luật) -->
+  <path d="M104 136 L 120 152 L 160 112" fill="none" stroke="#4338ca" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
